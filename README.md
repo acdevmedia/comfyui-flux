@@ -1,5 +1,9 @@
 # Flux Image ComfyUI One-Click
 
+![Flux Image ComfyUI One-Click](docs/banner.png)
+
+**[Deploy on Runpod](https://console.runpod.io/deploy?template=3l6xecpzep)** · New to Runpod? Start with the [short guide](docs/runpod-readme.md).
+
 [![Runpod](https://api.runpod.io/badge/acdevmedia/comfyui-flux)](https://console.runpod.io/hub/listing/acdevmedia/comfyui-flux)
 
 FLUX on ComfyUI: one repository for FLUX.1, FLUX.2 and FLUX 3 Klein, each with text-to-image and image-to-image. FLUX.2 (`dev`, or the fast Klein 4B "turbo" variant) is the default; FLUX.1 and the gated FLUX 3 Klein are other container tags.
